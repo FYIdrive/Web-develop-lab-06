@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import MovieCard from './MovieCard';
+import MovieCard from './Components/MovieCard';
 
 const OMDB_API_KEY = 'd6b40981';
 const SEARCH_HISTORY_KEY = 'movie-search-history';
